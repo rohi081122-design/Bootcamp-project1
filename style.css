@@ -1,0 +1,58 @@
+*{ 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+.navBar{
+    padding: 0 20px;
+    height: 60px;
+    background-color: beige;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logoDiv{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logoDiv img{
+    width: 70px;
+    border-radius: 100%;
+}
+.navLink a{
+    font-size: 20px;
+    padding-left: 20px;
+}
+.navBtn button{
+    padding: 10px 20px;
+    /* width: 70px; */
+    /* height: 30px; */
+    border:2px solid rgb(97, 89, 16);
+    /* background-color: khaki; */
+    border-radius: 20px;
+}
+.navBtn a{
+    padding: 10px 20px;
+    /* width: 150px; */
+    /* height: 100px; */
+    border:2px solid rgb(97, 89, 16);
+    background-color: khaki;
+    border-radius: 20px;
+}
+
+/* body part */
+.full{
+    padding: 10px 20px;
+}
+.info{
+    display: flex; 
+    padding: 0 0 0 20px;
+}
+.divSlider img{
+    background-size: cover;
+}
